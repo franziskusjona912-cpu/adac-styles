@@ -1,0 +1,2 @@
+{"schemaVersion":1,"id":"adacstyles","version":"1.0.0","name":"ADAC Styles","environment":"client",
+"entrypoints":{"client":["adac.AdacStyles"]},"depends":{"minecraft":"1.21.11","fabric-api":"*"}}
